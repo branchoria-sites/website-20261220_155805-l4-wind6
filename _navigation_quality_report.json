@@ -1,0 +1,354 @@
+{
+  "generated_at_utc": "2026-12-20T15:53:02.666784Z",
+  "report_schema_version": 1,
+  "summary": {
+    "total_pages_with_permalink": 4,
+    "visible_pages": 4,
+    "hidden_pages": 0,
+    "hidden_topic_index_pages": 0,
+    "hidden_flagged_pages": 0,
+    "visible_pages_without_inbound_links": 0,
+    "visible_orphan_pages": 0,
+    "visible_pages_with_empty_branch_sections": 0,
+    "visible_pages_with_missing_parent_target": 0,
+    "branch_navigation_coverage_percent": 100.0,
+    "inline_internal_edge_count": 9,
+    "inline_internal_target_page_count": 3,
+    "visible_pages_gaining_inbound_from_inline_links": 0,
+    "visible_pages_without_inline_inbound_links": 1,
+    "visible_pages_with_inline_outbound_links": 4,
+    "visible_pages_without_inline_outbound_links": 0,
+    "average_inline_inbound_links_per_visible_page": 2.25,
+    "unresolved_inline_internal_target_count": 0,
+    "related_report_edge_count": 9,
+    "related_report_cross_root_edge_count": 0,
+    "related_report_target_page_count": 4,
+    "visible_pages_with_related_report_panel": 3,
+    "visible_pages_without_related_report_panel": 1,
+    "related_report_panel_coverage_percent": 75.0,
+    "average_related_report_links_per_visible_page": 2.25,
+    "unresolved_related_report_target_count": 0,
+    "sample_edge_count": 29
+  },
+  "samples": {
+    "visible_without_inbound_links": [],
+    "visible_orphan_pages": [],
+    "visible_empty_branch_sections": [],
+    "visible_missing_parent_target": [],
+    "visible_gaining_inbound_from_inline_links": [],
+    "visible_without_inline_inbound_links": [
+      {
+        "basename": "Wind_turbine_drivetrain_c7fe61_index",
+        "title": "All Topics",
+        "permalink": "/wind-turbine-drivetrain/contents/"
+      }
+    ],
+    "visible_without_inline_outbound_links": [],
+    "visible_without_related_report_panel": [
+      {
+        "basename": "Wind_turbine_drivetrain_c7fe61_index",
+        "title": "All Topics",
+        "permalink": "/wind-turbine-drivetrain/contents/"
+      }
+    ],
+    "top_inline_internal_targets": [
+      {
+        "basename": "Wind_turbine_drivetrain_c7fe61",
+        "title": "Inside the Wind Turbine Drivetrain: Power, Wear and Failure",
+        "permalink": "/inside-the-wind-turbine-drivetrain/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "title": "Gearbox Failures",
+        "permalink": "/gearbox-failures/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "title": "Replacing a Wind Turbine Main Bearing Offshore",
+        "permalink": "/replacing-a-wind-turbine-main-bearing/",
+        "inline_inbound_count": 3
+      }
+    ],
+    "top_related_report_targets": [
+      {
+        "basename": "Wind_turbine_drivetrain_c7fe61_index",
+        "title": "All Topics",
+        "permalink": "/wind-turbine-drivetrain/contents/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "Wind_turbine_drivetrain_c7fe61",
+        "title": "Inside the Wind Turbine Drivetrain: Power, Wear and Failure",
+        "permalink": "/inside-the-wind-turbine-drivetrain/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "title": "Gearbox Failures",
+        "permalink": "/gearbox-failures/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "title": "Replacing a Wind Turbine Main Bearing Offshore",
+        "permalink": "/replacing-a-wind-turbine-main-bearing/",
+        "related_panel_inbound_count": 2
+      }
+    ],
+    "unresolved_inline_internal_targets": [],
+    "unresolved_related_report_targets": [],
+    "edge_samples": [
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61",
+        "to": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "type": "child"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61",
+        "to": "Wind_turbine_drivetrain_c7fe61_index",
+        "type": "child"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61",
+        "to": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "type": "child"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "to": "Wind_turbine_drivetrain_c7fe61",
+        "type": "parent"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "to": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "type": "sibling"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "to": "Wind_turbine_drivetrain_c7fe61",
+        "type": "ancestor"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "to": "Wind_turbine_drivetrain_c7fe61",
+        "type": "parent"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "to": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "type": "sibling"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "to": "Wind_turbine_drivetrain_c7fe61",
+        "type": "ancestor"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_index",
+        "to": "Wind_turbine_drivetrain_c7fe61",
+        "type": "parent"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_index",
+        "to": "Wind_turbine_drivetrain_c7fe61",
+        "type": "ancestor"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61",
+        "to": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61",
+        "to": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "to": "Wind_turbine_drivetrain_c7fe61",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "to": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "to": "Wind_turbine_drivetrain_c7fe61",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "to": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_index",
+        "to": "Wind_turbine_drivetrain_c7fe61",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_index",
+        "to": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_index",
+        "to": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61",
+        "to": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "type": "related_report"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61",
+        "to": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "type": "related_report"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61",
+        "to": "Wind_turbine_drivetrain_c7fe61_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "to": "Wind_turbine_drivetrain_c7fe61",
+        "type": "related_report"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "to": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "type": "related_report"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "to": "Wind_turbine_drivetrain_c7fe61_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "to": "Wind_turbine_drivetrain_c7fe61",
+        "type": "related_report"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "to": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "type": "related_report"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "to": "Wind_turbine_drivetrain_c7fe61_index",
+        "type": "related_report"
+      }
+    ],
+    "inline_edge_samples": [
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61",
+        "to": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61",
+        "to": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "to": "Wind_turbine_drivetrain_c7fe61",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "to": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "to": "Wind_turbine_drivetrain_c7fe61",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "to": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_index",
+        "to": "Wind_turbine_drivetrain_c7fe61",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_index",
+        "to": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_index",
+        "to": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "type": "inline_internal"
+      }
+    ],
+    "related_report_edge_samples": [
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61",
+        "to": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61",
+        "to": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61",
+        "to": "Wind_turbine_drivetrain_c7fe61_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "to": "Wind_turbine_drivetrain_c7fe61",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "to": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "to": "Wind_turbine_drivetrain_c7fe61_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "to": "Wind_turbine_drivetrain_c7fe61",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "to": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+        "to": "Wind_turbine_drivetrain_c7fe61_index",
+        "type": "related_report",
+        "cross_root": false
+      }
+    ]
+  },
+  "findings": []
+}

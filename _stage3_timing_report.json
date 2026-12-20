@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "page_count": 3,
+  "total_page_seconds": 44.2133,
+  "average_page_seconds": 14.7378,
+  "phase_totals_seconds": {
+    "media_svg": 35.5978,
+    "monetization": 4.9105,
+    "quality_write": 1.5902,
+    "youtube": 1.1423,
+    "content_assembly": 0.7903,
+    "content_cleanup_final": 0.1153,
+    "internal_links": 0.0656,
+    "content_cleanup_initial": 0.001,
+    "preparation": 0.0003
+  },
+  "slowest_pages": [
+    {
+      "base_name": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 16.0141,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.018,
+        "content_cleanup_final": 0.0366,
+        "media_svg": 11.8595,
+        "youtube": 0.1851,
+        "content_assembly": 0.2437,
+        "monetization": 2.5876,
+        "quality_write": 1.0832
+      }
+    },
+    {
+      "base_name": "Wind_turbine_drivetrain_c7fe61",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 14.8997,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0406,
+        "content_cleanup_final": 0.0508,
+        "media_svg": 11.4273,
+        "youtube": 0.6157,
+        "content_assembly": 0.2557,
+        "monetization": 2.2528,
+        "quality_write": 0.2562
+      }
+    },
+    {
+      "base_name": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.2995,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.007,
+        "content_cleanup_final": 0.0279,
+        "media_svg": 12.311,
+        "youtube": 0.3415,
+        "content_assembly": 0.2909,
+        "monetization": 0.0701,
+        "quality_write": 0.2508
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "Wind_turbine_drivetrain_c7fe61",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 14.8997,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0406,
+        "content_cleanup_final": 0.0508,
+        "media_svg": 11.4273,
+        "youtube": 0.6157,
+        "content_assembly": 0.2557,
+        "monetization": 2.2528,
+        "quality_write": 0.2562
+      }
+    },
+    {
+      "base_name": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 16.0141,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.018,
+        "content_cleanup_final": 0.0366,
+        "media_svg": 11.8595,
+        "youtube": 0.1851,
+        "content_assembly": 0.2437,
+        "monetization": 2.5876,
+        "quality_write": 1.0832
+      }
+    },
+    {
+      "base_name": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.2995,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.007,
+        "content_cleanup_final": 0.0279,
+        "media_svg": 12.311,
+        "youtube": 0.3415,
+        "content_assembly": 0.2909,
+        "monetization": 0.0701,
+        "quality_write": 0.2508
+      }
+    }
+  ],
+  "timed_pages": 3,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": false,
+    "mode": "process",
+    "worker_count": 1,
+    "workers_raw": "auto",
+    "max_workers": 2,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 0,
+    "reused_pages": 0,
+    "rebuilt_pages": 3,
+    "error_pages": 0,
+    "page_work_wall_seconds": 44.2188,
+    "rebuilt_pages_per_minute": 4.0707,
+    "queued_rebuild_pages_per_minute": 0.0,
+    "apparent_page_work_speedup": 0.9999,
+    "youtube_cache_prepare": null,
+    "process_worker_diagnostics": {
+      "completed_pages": 0,
+      "successful_pages": 0,
+      "failed_pages": 0,
+      "worker_summary": {},
+      "slowest_worker_pages": []
+    }
+  }
+}

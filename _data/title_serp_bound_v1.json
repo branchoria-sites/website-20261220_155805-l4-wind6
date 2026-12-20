@@ -1,0 +1,62 @@
+{
+ "schema_version": 1,
+ "constraint": "TITLE_SERP_BOUND_V1",
+ "bound": 60,
+ "audited": 4,
+ "violations": 0,
+ "findings": [],
+ "grants_authority": false,
+ "enforced_findings": [
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "Wind_turbine_drivetrain_c7fe61",
+   "title": "Inside the Wind Turbine Drivetrain: Power, Wear and Failure | Wind Drivetrains",
+   "char_count": 78,
+   "bound": 60,
+   "derived_serp_title": "Inside the Wind Turbine Drivetrain",
+   "source_title": "Inside the Wind Turbine Drivetrain: Power, Wear and Failure",
+   "composed_title": "Inside the Wind Turbine Drivetrain: Power, Wear and Failure | Wind Drivetrains",
+   "suffix_overhead_chars": 19,
+   "page_title_budget": 41,
+   "composed_derived_serp_title": "Inside the Wind Turbine Drivetrain | Wind Drivetrains",
+   "actionable": true,
+   "unsatisfiable": false,
+   "seo_title_set": true
+  },
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+   "title": "Why Wind Turbine Gearboxes Fail Years Too Early | Wind Drivetrains",
+   "char_count": 66,
+   "bound": 60,
+   "derived_serp_title": "Why Wind Turbine Gearboxes Fail Years Too",
+   "source_title": "Why Wind Turbine Gearboxes Fail Years Too Early",
+   "composed_title": "Why Wind Turbine Gearboxes Fail Years Too Early | Wind Drivetrains",
+   "suffix_overhead_chars": 19,
+   "page_title_budget": 41,
+   "composed_derived_serp_title": "Why Wind Turbine Gearboxes Fail Years Too | Wind Drivetrains",
+   "actionable": true,
+   "unsatisfiable": false,
+   "seo_title_set": true
+  },
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+   "title": "Replacing a Wind Turbine Main Bearing Offshore | Wind Drivetrains",
+   "char_count": 65,
+   "bound": 60,
+   "derived_serp_title": "Replacing a Wind Turbine Main Bearing",
+   "source_title": "Replacing a Wind Turbine Main Bearing Offshore",
+   "composed_title": "Replacing a Wind Turbine Main Bearing Offshore | Wind Drivetrains",
+   "suffix_overhead_chars": 19,
+   "page_title_budget": 41,
+   "composed_derived_serp_title": "Replacing a Wind Turbine Main Bearing | Wind Drivetrains",
+   "actionable": true,
+   "unsatisfiable": false,
+   "seo_title_set": true
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+  "generated_at_utc": "2026-12-20T15:53:02.650348Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 3,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "Wind_turbine_drivetrain_c7fe61_index",
+      "title": "Wind Turbine Drivetrain: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Wind_turbine_drivetrain_c7fe61",
+      "title": "Inside the Wind Turbine Drivetrain: Power, Wear and Failure",
+      "infographic_count": 3,
+      "templates": [
+        "versus",
+        "cards_grid",
+        "grid_stats"
+      ],
+      "roles": [
+        "comparison",
+        "summary",
+        "data"
+      ],
+      "titles": [
+        "Wind Turbine Drivetrain Architectures",
+        "Drivetrain Failure Mechanisms",
+        "Wind Turbine Engineering Metrics"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.333,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec",
+      "title": "Why Wind Turbine Gearboxes Fail Years Too Early",
+      "infographic_count": 3,
+      "templates": [
+        "fact_box_sidebar",
+        "anatomy_callouts",
+        "timeline_chain"
+      ],
+      "roles": [
+        "summary",
+        "taxonomy",
+        "chronology"
+      ],
+      "titles": [
+        "Root Causes of Early Gearbox Failure",
+        "Vulnerable Gearbox Component Locations",
+        "Lubricant Failure Progression Path"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a",
+      "title": "Replacing a Wind Turbine Main Bearing Offshore",
+      "infographic_count": 3,
+      "templates": [
+        "quadrant",
+        "list_vertical",
+        "process_steps"
+      ],
+      "roles": [
+        "comparison",
+        "summary",
+        "process"
+      ],
+      "titles": [
+        "Offshore Wind Bearing Repair Options",
+        "Main Bearing Failure Mechanisms",
+        "Economic Impact of Turbine Outages"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

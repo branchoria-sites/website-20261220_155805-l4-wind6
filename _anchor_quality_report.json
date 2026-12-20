@@ -1,0 +1,638 @@
+{
+  "schema_version": 1,
+  "links_scanned": 87,
+  "unreadable_destination_total": 7,
+  "links": [
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://wes.copernicus.org/articles/7/387/2022/",
+      "target": "https://wes.copernicus.org/articles/7/387/2022/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.energy.gov/eere/wind/wind-turbine-drivetrain-reliability-collaborative",
+      "target": "https://www.energy.gov/eere/wind/wind-turbine-drivetrain-reliability-collaborative",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.nrel.gov/wind/gearbox-reliability-collaborative.html",
+      "target": "https://www.nrel.gov/wind/gearbox-reliability-collaborative.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.nrel.gov/wind/",
+      "target": "https://www.nrel.gov/wind/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.nrel.gov/docs/fy07osti/41548.pdf",
+      "target": "https://www.nrel.gov/docs/fy07osti/41548.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.nrel.gov/docs/fy12osti/54567.pdf",
+      "target": "https://www.nrel.gov/docs/fy12osti/54567.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://iea-wind.org/",
+      "target": "https://iea-wind.org/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.iea.org/energy-system/renewables/wind",
+      "target": "https://www.iea.org/energy-system/renewables/wind",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.irena.org/Energy-Transition/Technology/Wind-energy",
+      "target": "https://www.irena.org/Energy-Transition/Technology/Wind-energy",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.irena.org/Publications/2023/Aug/Renewable-Power-Generation-Costs-in-2022",
+      "target": "https://www.irena.org/Publications/2023/Aug/Renewable-Power-Generation-Costs-in-2022",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://windeurope.org/",
+      "target": "https://windeurope.org/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.dnv.com/energy/",
+      "target": "https://www.dnv.com/energy/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.sandia.gov/wind/",
+      "target": "https://www.sandia.gov/wind/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.skf.com/group/industries/wind-energy",
+      "target": "https://www.skf.com/group/industries/wind-energy",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.iec.ch/",
+      "target": "https://www.iec.ch/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.flender.com/",
+      "target": "https://www.flender.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.zf.com/",
+      "target": "https://www.zf.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.vestas.com/",
+      "target": "https://www.vestas.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.siemensgamesa.com/",
+      "target": "https://www.siemensgamesa.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.gevernova.com/wind-power",
+      "target": "https://www.gevernova.com/wind-power",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.enercon.de/en/",
+      "target": "https://www.enercon.de/en/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.goldwind.com/en/",
+      "target": "https://www.goldwind.com/en/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://doggerbank.com/",
+      "target": "https://doggerbank.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://hornseaprojects.co.uk/",
+      "target": "https://hornseaprojects.co.uk/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://orsted.com/",
+      "target": "https://orsted.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://emp.lbl.gov/wind-technologies-market-report",
+      "target": "https://emp.lbl.gov/wind-technologies-market-report",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://atb.nrel.gov/",
+      "target": "https://atb.nrel.gov/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions",
+      "target": "https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.moog.com/",
+      "target": "https://www.moog.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.offshorewind.biz/",
+      "target": "https://www.offshorewind.biz/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.windpowermonthly.com/",
+      "target": "https://www.windpowermonthly.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.windpowerengineering.com/",
+      "target": "https://www.windpowerengineering.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.sciencedirect.com/journal/renewable-energy",
+      "target": "https://www.sciencedirect.com/journal/renewable-energy",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.mdpi.com/journal/energies",
+      "target": "https://www.mdpi.com/journal/energies",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.osti.gov/",
+      "target": "https://www.osti.gov/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61.md",
+      "anchor": "https://www.rechargenews.com/",
+      "target": "https://www.rechargenews.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://wes.copernicus.org/articles/7/387/2022/",
+      "target": "https://wes.copernicus.org/articles/7/387/2022/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://www.nrel.gov/wind/gearbox-reliability-collaborative.html",
+      "target": "https://www.nrel.gov/wind/gearbox-reliability-collaborative.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://www.nrel.gov/wind/",
+      "target": "https://www.nrel.gov/wind/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://www.nrel.gov/docs/fy07osti/41548.pdf",
+      "target": "https://www.nrel.gov/docs/fy07osti/41548.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://www.iec.ch/",
+      "target": "https://www.iec.ch/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://www.nrel.gov/docs/fy12osti/54567.pdf",
+      "target": "https://www.nrel.gov/docs/fy12osti/54567.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://www.energy.gov/eere/wind/wind-turbine-drivetrain-reliability-collaborative",
+      "target": "https://www.energy.gov/eere/wind/wind-turbine-drivetrain-reliability-collaborative",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://wes.copernicus.org/",
+      "target": "https://wes.copernicus.org/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://www.sciencedirect.com/journal/wear",
+      "target": "https://www.sciencedirect.com/journal/wear",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://www.skf.com/group/industries/wind-energy",
+      "target": "https://www.skf.com/group/industries/wind-energy",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://www.timken.com/",
+      "target": "https://www.timken.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://www.schaeffler.com/",
+      "target": "https://www.schaeffler.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://www.iso.org/",
+      "target": "https://www.iso.org/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://www.mdpi.com/journal/lubricants",
+      "target": "https://www.mdpi.com/journal/lubricants",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://www.windpowerengineering.com/",
+      "target": "https://www.windpowerengineering.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://www.mdpi.com/journal/energies",
+      "target": "https://www.mdpi.com/journal/energies",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://www.dnv.com/energy/",
+      "target": "https://www.dnv.com/energy/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://iea-wind.org/",
+      "target": "https://iea-wind.org/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://www.sandia.gov/wind/",
+      "target": "https://www.sandia.gov/wind/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://atb.nrel.gov/",
+      "target": "https://atb.nrel.gov/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://windeurope.org/",
+      "target": "https://windeurope.org/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "anchor": "https://www.sciencedirect.com/journal/renewable-energy",
+      "target": "https://www.sciencedirect.com/journal/renewable-energy",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://wes.copernicus.org/articles/7/387/2022/",
+      "target": "https://wes.copernicus.org/articles/7/387/2022/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.nrel.gov/wind/",
+      "target": "https://www.nrel.gov/wind/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.nrel.gov/wind/gearbox-reliability-collaborative.html",
+      "target": "https://www.nrel.gov/wind/gearbox-reliability-collaborative.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.iec.ch/",
+      "target": "https://www.iec.ch/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.dnv.com/energy/",
+      "target": "https://www.dnv.com/energy/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://iea-wind.org/",
+      "target": "https://iea-wind.org/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.irena.org/Publications/2023/Aug/Renewable-Power-Generation-Costs-in-2022",
+      "target": "https://www.irena.org/Publications/2023/Aug/Renewable-Power-Generation-Costs-in-2022",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://emp.lbl.gov/wind-technologies-market-report",
+      "target": "https://emp.lbl.gov/wind-technologies-market-report",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://windeurope.org/",
+      "target": "https://windeurope.org/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://orsted.com/",
+      "target": "https://orsted.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.siemensgamesa.com/",
+      "target": "https://www.siemensgamesa.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.gevernova.com/wind-power",
+      "target": "https://www.gevernova.com/wind-power",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.vestas.com/",
+      "target": "https://www.vestas.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.liftra.com/",
+      "target": "https://www.liftra.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.mammoet.com/",
+      "target": "https://www.mammoet.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.deme-group.com/offshore-energy",
+      "target": "https://www.deme-group.com/offshore-energy",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.jandenul.com/",
+      "target": "https://www.jandenul.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.vanoord.com/",
+      "target": "https://www.vanoord.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.boskalis.com/",
+      "target": "https://www.boskalis.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.windcarrier.com/",
+      "target": "https://www.windcarrier.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.cadeler.com/",
+      "target": "https://www.cadeler.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.seajacks.com/",
+      "target": "https://www.seajacks.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.windpowermonthly.com/",
+      "target": "https://www.windpowermonthly.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.offshorewind.biz/",
+      "target": "https://www.offshorewind.biz/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.rechargenews.com/",
+      "target": "https://www.rechargenews.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.windpowerengineering.com/",
+      "target": "https://www.windpowerengineering.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.skf.com/group/industries/wind-energy",
+      "target": "https://www.skf.com/group/industries/wind-energy",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.timken.com/",
+      "target": "https://www.timken.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "anchor": "https://www.schaeffler.com/",
+      "target": "https://www.schaeffler.com/",
+      "generic": false,
+      "probable_mismatch": false
+    }
+  ],
+  "generic_anchor_total": 0,
+  "probable_mismatch_total": 0,
+  "overoptimized_anchors": {},
+  "overoptimized_anchor_total": 0,
+  "rule": {
+    "generic_vocabulary": [
+      "click here",
+      "details",
+      "here",
+      "learn more",
+      "more info",
+      "read more",
+      "see more",
+      "this article",
+      "this page"
+    ],
+    "max_distinct_destinations_per_anchor": 1
+  },
+  "grants_authority": false,
+  "site_id": "legacy-a690d7d3b7ce3690bd07",
+  "pages_read": 4,
+  "status": "measured"
+}

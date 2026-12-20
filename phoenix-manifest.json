@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "legacy-a690d7d3b7ce3690bd07",
+    "identity_source": "legacy_root_set",
+    "network": "unassigned",
+    "title": "Turbine Drivetrain",
+    "canonical_url": "https://l4-wind6.branchoria.com",
+    "description": "Practical guides on Turbine Drivetrain, organized for fast browsing and comparison.",
+    "primary_focus_id": "technology",
+    "focus_ids": [
+      "technology",
+      "science"
+    ],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-4b90d14bfd093d65ebda",
+  "previous_release_id": "",
+  "generated_at": "2026-12-20T15:52:42Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "legacy-a690d7d3b7ce3690bd07:page:e24b666228a11e15b82b7069",
+      "logical_id": "wind-turbine-drivetrain-c7fe61",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://l4-wind6.branchoria.com/inside-the-wind-turbine-drivetrain/",
+      "title": "Inside the Wind Turbine Drivetrain: Power, Wear and Failure",
+      "summary": "A wind turbine's drivetrain is everything in the nacelle that turns the rotor's slow, heavy rotation into usable electricity: the main shaft and main bearings, the gearbox (if the design has one), the high-speed shaft, brake and coupling, the generator, plus the yaw drives, blade-pitch actuators, lubrication, cooling and condition-monitoring systems...",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "wind-turbine-drivetrain"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:c7427bddf2512f1ca2d5c784a72e93f76a04d6939c0936064b8fd61f69821752",
+      "reconciliation_fingerprint": "sha256:ef1cf0b5357a8dc0c83b669117b9a4369d16c99b186d5c6bab4e4e681a90b0e2",
+      "updated_at": "2026-12-20T15:52:09Z"
+    },
+    {
+      "id": "legacy-a690d7d3b7ce3690bd07:page:b20aa2d8a63b43bdbe6c8689",
+      "logical_id": "wind-turbine-drivetrain-c7fe61-gearbox-failure-modes-47b0ec",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://l4-wind6.branchoria.com/gearbox-failures/",
+      "title": "Gearbox Failures",
+      "summary": "Wind turbine gearboxes often fail well before their design life, and the causes are bearing damage, underestimated loads and contaminated oil rather than bad",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "legacy-a690d7d3b7ce3690bd07:page:e24b666228a11e15b82b7069"
+      },
+      "tags": [
+        "wind-turbine-drivetrain",
+        "gearbox-failures"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:714c46d24381805483c2651182e121244bb045866d7ee4a286b114b9eebd9fc8",
+      "reconciliation_fingerprint": "sha256:aa4e22c261b7183a66375dffe18c07cb7b93dd9905e906545581d93505099ad5",
+      "updated_at": "2026-12-20T15:52:24Z"
+    },
+    {
+      "id": "legacy-a690d7d3b7ce3690bd07:page:f71a3b1ae8fd63933db3a6fc",
+      "logical_id": "wind-turbine-drivetrain-c7fe61:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "https://l4-wind6.branchoria.com/wind-turbine-drivetrain/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of Wind Turbine Drivetrain, covering Gearbox Failures and Replacing a Wind Turbine Main Bearing....",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "legacy-a690d7d3b7ce3690bd07:page:e24b666228a11e15b82b7069"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:aa128f59d17330db477c4146749d7385ea4318825bf139dfe04c172dfff2e5ba",
+      "reconciliation_fingerprint": "sha256:a0e841c4f9038b94857473738cc02258ace8f4006614044b2db2d820e8ce3430",
+      "updated_at": "2026-12-20"
+    },
+    {
+      "id": "legacy-a690d7d3b7ce3690bd07:page:741a0d275dff5808d70da9d8",
+      "logical_id": "wind-turbine-drivetrain-c7fe61-main-bearing-replacement-fd1a5a",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://l4-wind6.branchoria.com/replacing-a-wind-turbine-main-bearing/",
+      "title": "Replacing a Wind Turbine Main Bearing Offshore",
+      "summary": "Replacing an offshore wind turbine main bearing is usually less about the bearing than about reaching it, lifting it and waiting for a safe weather window.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "legacy-a690d7d3b7ce3690bd07:page:e24b666228a11e15b82b7069"
+      },
+      "tags": [
+        "wind-turbine-drivetrain",
+        "main-bearing-replacement"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:d74ad38cb2c4609b49ee4e423aeefa0d91df631e3af3554532300eaf1ec10dbd",
+      "reconciliation_fingerprint": "sha256:ef18a0e767ef504d9770f0e0cecfb9187ee15f76fe3d85e1e869deec1e3290d9",
+      "updated_at": "2026-12-20T15:52:40Z"
+    }
+  ]
+}

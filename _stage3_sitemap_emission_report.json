@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "site_url": "https://l4-wind6.branchoria.com",
+  "baseurl": "",
+  "plugin_present": true,
+  "public_page_count": 4,
+  "sitemap_excluded_page_count": 0,
+  "findings": [],
+  "verdict": "EMITTED",
+  "sitemap_url": "https://l4-wind6.branchoria.com/sitemap.xml",
+  "reason": "plugin loaded with a site origin and public pages present",
+  "robots_sitemap_directives": [
+    "https://l4-wind6.branchoria.com/sitemap.xml"
+  ],
+  "expected_sitemap_url": "https://l4-wind6.branchoria.com/sitemap.xml"
+}

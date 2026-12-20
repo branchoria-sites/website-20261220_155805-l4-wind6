@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://l4-wind6.branchoria.com/sitemap.xml

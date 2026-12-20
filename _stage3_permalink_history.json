@@ -1,0 +1,23 @@
+{
+  "contract_version": "SLUG_PERMALINK_HISTORY_V1",
+  "lifecycle_contract_version": "SLUG_LIFECYCLE_CONTRACT_V1",
+  "pages": {
+    "Wind_turbine_drivetrain_c7fe61": {
+      "permalink": "/inside-the-wind-turbine-drivetrain/",
+      "title": "Inside the Wind Turbine Drivetrain: Power, Wear and Failure"
+    },
+    "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec": {
+      "permalink": "/gearbox-failures/",
+      "title": "Why Wind Turbine Gearboxes Fail Years Too Early"
+    },
+    "Wind_turbine_drivetrain_c7fe61_index": {
+      "permalink": "/wind-turbine-drivetrain/contents/",
+      "title": "Wind Turbine Drivetrain: All Topics"
+    },
+    "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a": {
+      "permalink": "/replacing-a-wind-turbine-main-bearing/",
+      "title": "Replacing a Wind Turbine Main Bearing Offshore"
+    }
+  },
+  "records": []
+}

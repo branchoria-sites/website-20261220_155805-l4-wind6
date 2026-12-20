@@ -1,0 +1,413 @@
+{
+  "site_id": "legacy-a690d7d3b7ce3690bd07",
+  "status": "measured",
+  "pages_read": 4,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Wind_turbine_drivetrain_c7fe61.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Inside the Wind Turbine Drivetrain: Power, Wear and Failure",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 662,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 2013,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 2158,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Three architectures, one trade-off",
+            "position": 3087,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "High-speed geared",
+            "position": 10357,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Medium-speed geared",
+            "position": 13426,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Direct drive",
+            "position": 16391,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why gearboxes fail before their time",
+            "position": 21856,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Main bearings: the load path nobody wants to fix offshore",
+            "position": 31795,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Yaw, pitch and cooling: the support systems that cause their own downtime",
+            "position": 40457,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Condition monitoring: what sensors catch and what they miss",
+            "position": 50460,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the drivetrain costs to keep running",
+            "position": 58469,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 73298,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "CLIMB, INSPECT, TORQUE, DESCEND T-SHIRT wind turbine engineer technician gift",
+            "position": 78725,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Offshore Wind Turbine Retro Renewable Energy Wind Engineer Green T-Shirt",
+            "position": 83392,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Things I Do In My Spare Time Wind Turbine Renewable Energy Engineer T-Shirt",
+            "position": 88468,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "YAW, PITCH, POWER T-SHIRT wind turbine engineer technician gift",
+            "position": 92707,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 96141,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 19,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Why Wind Turbine Gearboxes Fail Years Too Early",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 882,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1027,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2004,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Loads the gearbox was not designed for",
+            "position": 5345,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "The gearbox is part of the structure, not just a torque converter",
+            "position": 12359,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Bearings fail first, and not always for obvious reasons",
+            "position": 18067,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Lubrication: contaminated oil and heat",
+            "position": 30418,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What condition monitoring can and cannot catch",
+            "position": 44373,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The unsettled argument: design, manufacturing or operation?",
+            "position": 55208,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What would actually reduce early failures",
+            "position": 63929,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 71750,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Wind Mills in the Nature Framed Wall Art Poster Canvas Print Picture",
+            "position": 77413,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Wind Farm on the Horizon Wall Art Poster Print Home Decor Gift Idea",
+            "position": 82582,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "wind turbine 4 Wall Art Poster Print Home Decor Gift Idea",
+            "position": 87723,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Wind Turbine On Mountain Framed Wall Art Poster Canvas Print Picture",
+            "position": 92886,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 96904,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 17,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Wind_turbine_drivetrain_c7fe61_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Wind Turbine Drivetrain: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Wind Turbine Drivetrain",
+            "position": 45,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Replacing a Wind Turbine Main Bearing Offshore",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 888,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1033,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1966,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The decision: up-tower lifting, crane vessel or run to failure",
+            "position": 4996,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why the main bearing is hard to reach",
+            "position": 8820,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Crane vessels versus up-tower lifting",
+            "position": 24859,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What an outage actually costs",
+            "position": 41770,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "When replacement beats running to failure",
+            "position": 51031,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What changes the verdict",
+            "position": 61294,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 71894,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Wind Renewable Energy Framed Wall Art Poster Canvas Print Picture",
+            "position": 77587,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Patent Print - Wind Turbine/Green Energy/Windmill - Vintage Poster Wall Art - A4",
+            "position": 82467,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Wind Farm on the Horizon Wall Art Poster Print Home Decor Gift Idea",
+            "position": 86948,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Wind Mills in the Nature Framed Wall Art Poster Canvas Print Picture",
+            "position": 92161,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 96220,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 16,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Branchoria",
+ "brand_tokens_searched": [
+  "branchoria"
+ ],
+ "full_phrase_match_count": 3,
+ "generated_at": "2026-12-20T15:53:02",
+ "message": "Configured brand appears verbatim in page sources. evidence=pages/Wind_turbine_drivetrain_c7fe61.md: \"...n; availability and pricing can change. branchoria may earn a commission if you purchase t...\"; pages/Wind_turbine_drivetrain_c7fe61_gearbox_failure_modes_47b0ec.md: \"...n; availability and pricing can change. branchoria may earn a commission if you purchase t...\"; pages/Wind_turbine_drivetrain_c7fe61_main_bearing_replacement_fd1a5a.md: \"...n; availability and pricing can change. branchoria may earn a commission if you purchase t...\" competing_site_labels=1: \"Turbine Drivetrain\" (_config.yml title, _config.yml short_title, _includes/footer.html footer-title) names the site rather than the configured brand \"Branchoria\", so a label from another job publishes beside it.",
+ "page_sources_scanned": 5,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 0,
+ "verdict": "coherent",
+ "warning": true
+}

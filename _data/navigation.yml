@@ -1,0 +1,14 @@
+sidebar_generated:
+- title: Inside the Wind Turbine Drivetrain
+  title_full: 'Inside the Wind Turbine Drivetrain: Power, Wear and Failure'
+  url: /inside-the-wind-turbine-drivetrain/
+  children:
+  - title: Gearbox Failures
+    title_full: Why Wind Turbine Gearboxes Fail Years Too Early | Turbine Drivetrain
+    url: /gearbox-failures/
+  - title: Replacing a Wind Turbine Main Bearing
+    title_full: Replacing a Wind Turbine Main Bearing Offshore | Turbine Drivetrain
+    url: /replacing-a-wind-turbine-main-bearing/
+  - title: All Topics
+    title_full: 'Wind Turbine Drivetrain: All Topics'
+    url: /wind-turbine-drivetrain/contents/
